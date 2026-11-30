@@ -163,9 +163,11 @@ ul,ol{margin:0;padding:0;list-style:none}
 :root{--sw:#ffffff;--sb:#f2ebdb;--sg:#e1ebdd}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--sw:#151c18;--sb:#1f1c15;--sg:#1b2b22}}
 :root[data-theme="dark"]{--sw:#151c18;--sb:#1f1c15;--sg:#1b2b22}
-.lanes,#entreprise,#faq{background-color:var(--sw)}
-#coaching,#infos{background-color:var(--sb)}
-#natation,#apropos{background-color:var(--sg)}
+.lanes,#entreprise,#faq{background-color:var(--sw);--secbg:var(--sw)}
+#coaching,#infos{background-color:var(--sb);--secbg:var(--sb)}
+#natation,#apropos{background-color:var(--sg);--secbg:var(--sg)}
+/* grand numéro : contour net (le remplissage couvre les chevauchements internes de la police) */
+.sec .side .num{color:var(--secbg,var(--bg));paint-order:stroke fill;-webkit-text-stroke:3px var(--sc,var(--water))}
 .sgrid{display:grid;grid-template-columns:minmax(0,.34fr) minmax(0,1fr);gap:clamp(2rem,5vw,4.5rem)}
 .side{position:sticky;top:6rem;align-self:start}
 .side .num{display:block;font-size:clamp(4rem,9vw,7.5rem);font-weight:800;letter-spacing:-.07em;line-height:.85;color:transparent;-webkit-text-stroke:1.5px var(--sc,var(--water));margin-bottom:.8rem}
