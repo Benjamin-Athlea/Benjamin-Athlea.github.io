@@ -127,7 +127,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 .badge{margin-top:1.1rem;max-width:34rem;padding:.75rem 1rem;border:1.5px solid rgba(232,213,176,.5);border-radius:12px;background:rgba(232,213,176,.09);font-size:.92rem;color:var(--on-dark)}
 
 /* couloirs */
-.lanes{padding:clamp(3rem,7vw,5rem) 0 clamp(3rem,6vw,4.5rem);background:var(--bg) var(--topo) 0 0/600px 300px}
+.lanes{padding:clamp(3rem,7vw,5rem) 0 clamp(3rem,6vw,4.5rem);background:var(--bg)}
 .lanes .wrap{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(1.4rem,3.5vw,2.4rem) clamp(1rem,3vw,2rem);box-shadow:0 22px 40px -32px rgba(20,40,30,.55)}
 .lanes h2{font-size:clamp(1.6rem,3vw,2.2rem);margin:.8rem 0 1.6rem}
 .lane{display:grid;grid-template-columns:4.5rem 1fr auto;gap:1.2rem;align-items:center;padding:1.4rem 1.2rem;border-top:1px solid var(--line);text-decoration:none;color:inherit;position:relative;transition:background .25s}
@@ -149,7 +149,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 @media (max-width:700px){.lane{grid-template-columns:3rem 1fr;padding:1.2rem .2rem}.lane .n{font-size:2rem}.lane .px{grid-column:2;text-align:left}.lane .arr{display:none}}
 
 /* sections */
-.sec{padding:clamp(4rem,9vw,7rem) 0;border-top:1px solid var(--line);background:var(--bg) var(--topo) 0 0/600px 300px}
+.sec{padding:clamp(4rem,9vw,7rem) 0;border-top:1px solid var(--line);background:var(--bg)}
 .sec.alt{background-color:var(--bg2)}
 /* léger grain de papier sur les sections */
 :root{--grainc:#0f1f19;--grain-o:.12}
@@ -157,6 +157,8 @@ ul,ol{margin:0;padding:0;list-style:none}
 :root[data-theme="dark"]{--grainc:#f5ecd7;--grain-o:.09}
 .sec,.lanes{position:relative;isolation:isolate}
 .sec::before,.lanes::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:var(--grainc);opacity:var(--grain-o);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1.6 -.5'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E") 0 0/200px 200px;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1.6 -.5'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E") 0 0/200px 200px}
+/* lignes d'eau de piscine sur « Par où commencer » */
+.lanes::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:var(--water2);opacity:.32;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='48'%3E%3Cpath d='M0 24h72' stroke='%23000' stroke-width='1'/%3E%3Ccircle cx='6' cy='24' r='3.4'/%3E%3Ccircle cx='18' cy='24' r='3.4'/%3E%3Ccircle cx='30' cy='24' r='3.4'/%3E%3Ccircle cx='42' cy='24' r='3.4'/%3E%3Ccircle cx='54' cy='24' r='3.4'/%3E%3Ccircle cx='66' cy='24' r='3.4'/%3E%3C/svg%3E") 0 0/72px 48px;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='48'%3E%3Cpath d='M0 24h72' stroke='%23000' stroke-width='1'/%3E%3Ccircle cx='6' cy='24' r='3.4'/%3E%3Ccircle cx='18' cy='24' r='3.4'/%3E%3Ccircle cx='30' cy='24' r='3.4'/%3E%3Ccircle cx='42' cy='24' r='3.4'/%3E%3Ccircle cx='54' cy='24' r='3.4'/%3E%3Ccircle cx='66' cy='24' r='3.4'/%3E%3C/svg%3E") 0 0/72px 48px}
 .sgrid{display:grid;grid-template-columns:minmax(0,.34fr) minmax(0,1fr);gap:clamp(2rem,5vw,4.5rem)}
 .side{position:sticky;top:6rem;align-self:start}
 .side .num{display:block;font-size:clamp(4rem,9vw,7.5rem);font-weight:800;letter-spacing:-.07em;line-height:.85;color:transparent;-webkit-text-stroke:1.5px var(--sc,var(--water));margin-bottom:.8rem}
@@ -172,8 +174,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 .specs{display:grid;grid-template-columns:repeat(6,1fr);gap:1rem}
 .spec{grid-column:span 2;background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
 .spec:nth-child(4),.spec:nth-child(5){grid-column:span 3}
-.spec figure{margin:0;aspect-ratio:4/3;overflow:hidden}
-.spec:nth-child(4) figure,.spec:nth-child(5) figure{aspect-ratio:16/9}
+.spec figure{margin:0;aspect-ratio:4/3;overflow:hidden;background:var(--bg2)}
 .spec img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
 .spec:hover img{transform:scale(1.04)}
 .spec div{padding:1.1rem 1.2rem 1.3rem}
@@ -443,11 +444,11 @@ footer .links a{display:block;margin-bottom:.35rem}
 <div class="body">
 <p class="intro rv">Que vous souhaitiez débuter une activité physique pour votre santé ou vous lancer dans la compétition, je peux vous accompagner dans différents domaines&nbsp;: perte de poids, remise en forme, renforcement, pilates, trail…</p>
 <ul class="specs">
-<li class="spec rv"><figure><img src="img/coaching-perte-de-poids.webp" alt="Homme en fente latérale avec un kettlebell pendant une séance de coaching perte de poids" loading="lazy"></figure><div><h4>Perte de poids</h4><p>Un plan d’entraînement progressif et des repères simples pour perdre du poids sans régime extrême, et garder les résultats dans la durée.</p></div></li>
+<li class="spec rv"><figure><img src="img/coaching-perte-de-poids.webp" alt="Mains qui découpent des légumes frais sur une planche, préparation d’un repas équilibré" loading="lazy"></figure><div><h4>Perte de poids</h4><p>Un plan d’entraînement progressif et des repères simples pour perdre du poids sans régime extrême, et garder les résultats dans la durée.</p></div></li>
 <li class="spec rv"><figure><img src="img/renforcement-musculaire.webp" alt="Sportive en exercice abdominal avec un ballon lesté, séance de renforcement musculaire" loading="lazy"></figure><div><h4>Renforcement musculaire</h4><p>Gagner en force et en tonus, améliorer votre posture, avec ou sans matériel.</p></div></li>
-<li class="spec rv"><figure><img src="img/remise-en-forme.webp" alt="Femme en étirement sur un tapis pendant une séance de remise en forme" loading="lazy"></figure><div><h4>Remise en forme</h4><p>Reprendre en douceur après une pause, une blessure ou une période plus sédentaire, à votre allure.</p></div></li>
-<li class="spec rv"><figure><img src="img/pilates-matwork.webp" alt="Femme en posture de pilates au sol (matwork)" loading="lazy"></figure><div><h4>Pilates</h4><p>Du pilates au sol (matwork) pour renforcer les muscles profonds, améliorer votre posture et gagner en souplesse.</p></div></li>
-<li class="spec rv"><figure><img src="img/initiation-trail.webp" alt="Coureur en pleine foulée sur un sentier, initiation au trail" loading="lazy"></figure><div><h4>Trail / Running</h4><p>Découvrir la course en nature, progresser sans vous blesser et profiter des beaux sentiers autour d’Ottrott.</p></div></li>
+<li class="spec rv"><figure><img src="img/remise-en-forme.webp" alt="Femme allongée sur un tapis qui lève deux haltères, séance de remise en forme" loading="lazy"></figure><div><h4>Remise en forme</h4><p>Reprendre en douceur après une pause, une blessure ou une période plus sédentaire, à votre allure.</p></div></li>
+<li class="spec rv"><figure><img src="img/pilates-matwork.webp" alt="Femme en position de planche, une jambe tendue, au sol (pilates matwork)" loading="lazy"></figure><div><h4>Pilates</h4><p>Du pilates au sol (matwork) pour renforcer les muscles profonds, améliorer votre posture et gagner en souplesse.</p></div></li>
+<li class="spec rv"><figure><img src="img/initiation-trail.webp" alt="Coureuse qui monte une pente dans une forêt de pins, initiation au trail" loading="lazy"></figure><div><h4>Trail / Running</h4><p>Découvrir la course en nature, progresser sans vous blesser et profiter des beaux sentiers autour d’Ottrott.</p></div></li>
 </ul>
 
 <div class="rv">
