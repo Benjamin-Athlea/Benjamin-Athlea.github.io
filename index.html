@@ -71,7 +71,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 .rope{height:5px;background:var(--rope);border-radius:3px;opacity:.9}
 
 /* en-tête */
-.top{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 86%,transparent);}
+.top{position:sticky;top:0;z-index:30;background:var(--bg);}
 .top .wrap{display:flex;align-items:center;gap:1rem;min-height:68px}
 .logo{display:flex;align-items:center;gap:.55rem;text-decoration:none;color:var(--ink);font-size:1.18rem;letter-spacing:-.01em;margin-right:auto}
 .logo svg{width:32px;height:30px}
@@ -80,7 +80,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 .nav a{padding:.5rem .7rem .75rem;white-space:nowrap;text-decoration:none;font-weight:600;font-size:.95rem;color:var(--text);transition:color .2s}
 .nav a:hover,.nav a.on{color:var(--ink)}
 /* vague sous le menu : le segment coloré suit la lecture */
-:root{--navwave:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='10'%3E%3Cpath d='M0 5c4.566-1.537 8.934-3 14-3s9.434 1.463 14 3s8.934 3 14 3s9.434-1.463 14-3' fill='none' stroke='%23000' stroke-width='2.3' stroke-linecap='round'/%3E%3C/svg%3E");--navwave2:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='10'%3E%3Cpath d='M0 5c4.566-1.537 8.934-3 14-3s9.434 1.463 14 3s8.934 3 14 3s9.434-1.463 14-3' fill='none' stroke='%23000' stroke-width='3.6' stroke-linecap='round'/%3E%3C/svg%3E")}
+:root{--navwave:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='10'%3E%3Cpath d='M0 5c4.566-1.537 8.934-3 14-3s9.434 1.463 14 3s8.934 3 14 3s9.434-1.463 14-3' fill='none' stroke='%23000' stroke-width='2.3' stroke-linecap='round'/%3E%3C/svg%3E");--wavefill:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='10'%3E%3Cpath d='M0 0H56V5C51.434 6.537 47.066 8 42 8C36.934 8 32.566 6.537 28 5C23.434 3.463 19.066 2 14 2C8.934 2 4.566 3.463 0 5Z' fill='%23000'/%3E%3C/svg%3E");--navwave2:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='10'%3E%3Cpath d='M0 5c4.566-1.537 8.934-3 14-3s9.434 1.463 14 3s8.934 3 14 3s9.434-1.463 14-3' fill='none' stroke='%23000' stroke-width='3.6' stroke-linecap='round'/%3E%3C/svg%3E")}
 @property --x{syntax:"<length>";inherits:false;initial-value:0px}
 @property --rr{syntax:"<length>";inherits:false;initial-value:0px}
 @property --cl{syntax:"<color>";inherits:false;initial-value:#2f8a4e}
@@ -95,7 +95,8 @@ ul,ol{margin:0;padding:0;list-style:none}
 .top .btn{min-height:42px;padding:.6rem 1.1rem;font-size:.95rem}
 #menubtn{display:none}
 /* ligne d'eau en forme de vague, sous tout l'en-tête */
-.progress{position:absolute;left:0;right:0;bottom:0;height:10px;background:var(--rope);opacity:.9;pointer-events:none;-webkit-mask:var(--navwave) 0 0/56px 10px repeat-x;mask:var(--navwave) 0 0/56px 10px repeat-x}
+.progress{position:absolute;left:0;right:0;bottom:-10px;height:10px;background:var(--rope);opacity:.9;pointer-events:none;-webkit-mask:var(--navwave) 0 0/56px 10px repeat-x;mask:var(--navwave) 0 0/56px 10px repeat-x}
+.top::after{content:"";position:absolute;left:0;right:0;bottom:-10px;height:10px;background:var(--bg);pointer-events:none;-webkit-mask:var(--wavefill) 0 0/56px 10px repeat-x;mask:var(--wavefill) 0 0/56px 10px repeat-x}
 @media (max-width:1000px){
  #menubtn{display:grid}
  .nwave{display:none}
@@ -407,7 +408,7 @@ footer .links a{display:block;margin-bottom:.35rem}
 <header class="top" id="top">
 <div class="wrap">
 <a class="logo" href="#accueil" aria-label="Athlea Coaching, retour en haut de page"><svg aria-hidden="true"><use href="#mark"/></svg><span><b>athlea</b> coaching</span></a>
-<nav class="nav" id="menu" aria-label="Navigation principale"><a href="#coaching">Coaching</a><a href="#natation">Natation</a><a href="#entreprise">Entreprise</a><a href="#infos">Comment ça se passe</a><span class="nwave" aria-hidden="true"><i></i></span></nav>
+<nav class="nav" id="menu" aria-label="Navigation principale"><a href="#coaching">Coaching</a><a href="#natation">Natation</a><a href="#entreprise">Entreprise</a><a href="#infos">Infos pratiques</a><span class="nwave" aria-hidden="true"><i></i></span></nav>
 <button class="ibtn" id="themebtn" type="button" aria-label="Changer de thème"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
 <a class="btn" href="#contact">Demander une séance</a>
 <button class="ibtn" id="menubtn" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
