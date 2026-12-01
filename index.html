@@ -71,7 +71,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 .rope{height:5px;background:var(--rope);border-radius:3px;opacity:.9}
 
 /* en-tête */
-.top{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px)}
+.top{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 86%,transparent);}
 .top .wrap{display:flex;align-items:center;gap:1rem;min-height:68px}
 .logo{display:flex;align-items:center;gap:.55rem;text-decoration:none;color:var(--ink);font-size:1.18rem;letter-spacing:-.01em;margin-right:auto}
 .logo svg{width:32px;height:30px}
@@ -122,7 +122,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 .mosaic figure{margin:0;border-radius:var(--r);overflow:hidden;position:relative}
 .mosaic figure:first-child{grid-row:1/3}
 .mosaic img{width:100%;height:100%;object-fit:cover}
-.mosaic figcaption{position:absolute;left:.7rem;bottom:.7rem;padding:.3rem .7rem;border-radius:999px;background:rgba(17,36,27,.72);color:var(--cream);font-size:.78rem;font-weight:600;backdrop-filter:blur(6px)}
+.mosaic figcaption{position:absolute;left:.7rem;bottom:.7rem;padding:.3rem .7rem;border-radius:999px;background:rgba(17,36,27,.72);color:var(--cream);font-size:.78rem;font-weight:600;}
 @media (max-width:860px){.hero .wrap{grid-template-columns:1fr}.mosaic{aspect-ratio:1/.8;max-width:520px}}
 .badge{margin-top:1.1rem;max-width:34rem;padding:.75rem 1rem;border:1.5px solid rgba(232,213,176,.5);border-radius:12px;background:rgba(232,213,176,.09);font-size:.92rem;color:var(--on-dark)}
 
@@ -407,9 +407,9 @@ footer .links a{display:block;margin-bottom:.35rem}
 <header class="top" id="top">
 <div class="wrap">
 <a class="logo" href="#accueil" aria-label="Athlea Coaching, retour en haut de page"><svg aria-hidden="true"><use href="#mark"/></svg><span><b>athlea</b> coaching</span></a>
-<nav class="nav" id="menu" aria-label="Navigation principale"><a href="#coaching">Coaching</a><a href="#natation">Natation</a><a href="#entreprise">Entreprise</a><a href="#infos">Comment ça se passe</a><a href="#apropos">Qui suis-je</a><a href="#faq">FAQ</a><span class="nwave" aria-hidden="true"><i></i></span></nav>
+<nav class="nav" id="menu" aria-label="Navigation principale"><a href="#coaching">Coaching</a><a href="#natation">Natation</a><a href="#entreprise">Entreprise</a><a href="#infos">Comment ça se passe</a><span class="nwave" aria-hidden="true"><i></i></span></nav>
 <button class="ibtn" id="themebtn" type="button" aria-label="Changer de thème"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
-<a class="btn" href="#contact">Écrivez-moi</a>
+<a class="btn" href="#contact">Demander une séance</a>
 <button class="ibtn" id="menubtn" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 </div>
 <div class="progress" aria-hidden="true"></div>
@@ -422,7 +422,7 @@ footer .links a{display:block;margin-bottom:.35rem}
 <span class="kicker">Coach sportif et maître-nageur · Ottrott</span>
 <h1>Bouger mieux, <em>durablement.</em></h1>
 <p class="lead">Perdre du poids, vous renforcer, découvrir le pilates ou apprendre à nager, même si l’eau vous fait peur&nbsp;: je vous accompagne chez vous autour d’Ottrott, en entreprise ou à distance, à votre rythme.</p>
-<div class="acts"><a class="btn" href="#contact">Écrivez-moi<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><span>ou appelez-moi au <a class="tel" href="tel:+33765686708">07&nbsp;65&nbsp;68&nbsp;67&nbsp;08</a></span></div>
+<div class="acts"><a class="btn" href="#contact">Demander une séance<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><span>ou appelez-moi au <a class="tel" href="tel:+33765686708">07&nbsp;65&nbsp;68&nbsp;67&nbsp;08</a></span></div>
 <p class="note">Un petit message suffit, je vous réponds sous 48&nbsp;heures. Pour le coaching sportif, <b>le premier échange est offert</b>&nbsp;: 30&nbsp;minutes au téléphone ou en visio pour faire connaissance, sans engagement.</p>
 <p class="badge">Je viens jusqu’à vous, à Ottrott et jusqu’à 30&nbsp;km alentour (Obernai, Barr, Rosheim, Molsheim…).</p>
 </div>
